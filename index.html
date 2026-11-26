@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cursor Demo — Brush Trail & Dynamic Themes</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor Elements -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- Trail Canvas -->
+  <canvas id="trail-canvas"></canvas>
+
+  <!-- Demo Content -->
+  <main class="demo-page">
+    <h1 class="hero-title">
+      Move your <span class="accent">mouse</span><br>
+      to paint the <span class="accent">trail</span>
+    </h1>
+    
+    <p class="hero-subtitle">
+      A smooth decay brush cursor with fluid dynamics and real-time color shifting.
+    </p>
+
+    <div class="cards">
+      <div class="card interactive">
+        <div class="card-icon">✦</div>
+        <div class="card-label">Design</div>
+      </div>
+      <div class="card interactive">
+        <div class="card-icon">⚡</div>
+        <div class="card-label">Engineer</div>
+      </div>
+      <div class="card interactive">
+        <div class="card-icon">◎</div>
+        <div class="card-label">Build</div>
+      </div>
+    </div>
+
+    <div class="swatches">
+      <button 
+        class="swatch swatch-orange interactive active" 
+        data-color="#b15f2c" 
+        data-hover="#cf8047"
+        data-glow="rgba(177, 95, 44, 0.35)" 
+        data-soft="rgba(177, 95, 44, 0.12)"
+        aria-label="Orange theme">
+      </button>
+      <button 
+        class="swatch swatch-amber interactive" 
+        data-color="#cf8047" 
+        data-hover="#e59866"
+        data-glow="rgba(207, 128, 71, 0.35)" 
+        data-soft="rgba(207, 128, 71, 0.12)"
+        aria-label="Amber theme">
+      </button>
+      <button 
+        class="swatch swatch-gold interactive" 
+        data-color="#d4a843" 
+        data-hover="#f1c40f"
+        data-glow="rgba(212, 168, 67, 0.35)" 
+        data-soft="rgba(212, 168, 67, 0.12)"
+        aria-label="Gold theme">
+      </button>
+      <button 
+        class="swatch swatch-red interactive" 
+        data-color="#c0392b" 
+        data-hover="#e74c3c"
+        data-glow="rgba(192, 57, 43, 0.35)" 
+        data-soft="rgba(192, 57, 43, 0.12)"
+        aria-label="Red theme">
+      </button>
+      <button 
+        class="swatch swatch-emerald interactive" 
+        data-color="#10b981" 
+        data-hover="#34d399"
+        data-glow="rgba(16, 185, 129, 0.35)" 
+        data-soft="rgba(16, 185, 129, 0.12)"
+        aria-label="Emerald theme">
+      </button>
+      <button 
+        class="swatch swatch-cyan interactive" 
+        data-color="#06b6d4" 
+        data-hover="#22d3ee"
+        data-glow="rgba(6, 182, 212, 0.35)" 
+        data-soft="rgba(6, 182, 212, 0.12)"
+        aria-label="Cyan theme">
+      </button>
+      <button 
+        class="swatch swatch-white interactive" 
+        data-color="#f1f0ee" 
+        data-hover="#ffffff"
+        data-glow="rgba(241, 240, 238, 0.35)" 
+        data-soft="rgba(241, 240, 238, 0.12)"
+        aria-label="White theme">
+      </button>
+    </div>
+
+    <button class="pill-btn interactive">Get Started →</button>
+  </main>
+
+  <footer class="hint">Move mouse · Hover cards · Click swatches to change color</footer>
+
+  <!-- Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
